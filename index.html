@@ -61,7 +61,7 @@
     #pricing td[style*="white-space: nowrap"] { white-space: normal !important; }
   }
   .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto 1fr; grid-template-areas: "top img" "bot img"; column-gap: 56px; row-gap: 28px; align-items: start; }
-  @media (min-width: 901px) { .hero-img { padding: 20px !important; width: min(100%, max(340px, calc((100vh - 310px) * 1.1 + 44px))); max-width: 500px; justify-self: end; box-sizing: border-box; } }
+  @media (min-width: 901px) { .hero { grid-template-columns: minmax(0, 1fr) minmax(0, min(500px, 42vw)); } .hero-img { padding: 20px !important; width: 100%; box-sizing: border-box; } }
   .hero-top { grid-area: top; } .hero-bot { grid-area: bot; } .hero-img { grid-area: img; align-self: start; }
   @media (max-width: 900px) {
     .hero { grid-template-columns: 1fr; grid-template-areas: "top" "img" "bot"; row-gap: 24px; }
