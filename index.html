@@ -88,6 +88,14 @@
   .step p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--color-neutral-800); }
   .stepno { font-family: var(--mark); font-weight: 700; font-size: 13px; color: #c9500f; }
 
+  .samples { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .smp { display: block; color: inherit; }
+  .smpimg { position: relative; aspect-ratio: 1 / 1; background: #fff; border: 1px solid var(--color-neutral-400); box-shadow: var(--shadow-md); display: flex; align-items: center; justify-content: center; padding: 8px; box-sizing: border-box; transition: transform .15s; }
+  .smp:hover .smpimg { transform: translateY(-3px); }
+  .smpimg img { max-width: 100%; max-height: 100%; width: auto; height: auto; display: block; }
+  .smp h3 { margin: 14px 0 2px; font-family: var(--font-heading); font-weight: 600; font-size: 18px; letter-spacing: 0.03em; text-transform: uppercase; color: var(--color-accent-900); }
+  .smp p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--color-neutral-800); }
+  @media (max-width: 900px) { .samples { grid-template-columns: repeat(2, 1fr); gap: 14px; } .smp h3 { font-size: 15px; } .smp p { font-size: 13px; } }
   .docs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .doc { display: block; color: inherit; }
   .docimg { aspect-ratio: 4 / 5; overflow: hidden; background: #fff; border: 1px solid var(--color-neutral-400); box-shadow: var(--shadow-md); transition: transform .15s; }
@@ -246,6 +254,36 @@
         <div class="docimg"><img src="assets/sample-crew-sheet.webp" width="1600" height="1921" alt="Sample crew information sheet"></div>
         <h3>Crew information sheet</h3>
         <p>One page for the crew, included with every TGS.</p>
+      </a>
+    </div>
+  </section>
+
+
+  <section class="sec" id="samples" style="max-width: 1200px; margin: 0 auto; padding: 0 32px 88px;">
+    <div class="sechead" style="display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-bottom: 32px;">
+      <h2 class="h2x">Sample plans</h2>
+      <p class="lede">Four typical jobs, from a driveway to a lane closure. Tap any plan to see it full size.</p>
+    </div>
+    <div class="samples">
+      <a class="smp" href="assets/plan-sample-01t.webp" target="_blank" rel="noopener">
+        <div class="smpimg"><img src="assets/plan-sample-01t-thumb.webp" loading="lazy" alt="Sample TGS: driveway crossover on a 50 km/h street with footpath closed"></div>
+        <h3>Driveway crossover</h3>
+        <p>50 km/h, footpath closed</p>
+      </a>
+      <a class="smp" href="assets/plan-sample-02t.webp" target="_blank" rel="noopener">
+        <div class="smpimg"><img src="assets/plan-sample-02t-thumb.webp" loading="lazy" alt="Sample TGS: footpath diversion with mesh fencing and a 2 m temporary path"></div>
+        <h3>Footpath diversion</h3>
+        <p>Pedestrians diverted around the work area</p>
+      </a>
+      <a class="smp" href="assets/plan-sample-03t.webp" target="_blank" rel="noopener">
+        <div class="smpimg"><img src="assets/plan-sample-03t-thumb.webp" loading="lazy" alt="Sample TGS: shoulder closure on a 60 km/h road"></div>
+        <h3>Shoulder works</h3>
+        <p>60 km/h, shoulder closed</p>
+      </a>
+      <a class="smp" href="assets/plan-sample-04t.webp" target="_blank" rel="noopener">
+        <div class="smpimg"><img src="assets/plan-sample-04t-thumb.webp" loading="lazy" alt="Sample TGS: lane closure with traffic controllers and stepped speed limits on an 80 km/h road"></div>
+        <h3>Lane closure</h3>
+        <p>80 km/h road, traffic controllers</p>
       </a>
     </div>
   </section>
